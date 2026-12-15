@@ -1,0 +1,10 @@
+== branch feat/file-explorer-open-keybinding ==
+keybindings: {} (default)
+  Space -> opens README.md
+  Enter -> renames README.md
+keybindings: { 'fileExplorer.open': ['Enter'] }
+  Space -> opens README.md
+  Enter -> opens README.md
+ ✓ PROOF #69255: Enter in the File Explorer > without a binding (default)
+ ✓ PROOF #69255: Enter in the File Explorer > with 'fileExplorer.open': ['Enter'] in Settings → Keyboard Shortcuts
+      Tests  2 passed (2)

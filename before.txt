@@ -1,0 +1,12 @@
+== origin/main ==
+keybindings: {} (default)
+  Space -> opens README.md
+  Enter -> renames README.md
+keybindings: { 'fileExplorer.open': ['Enter'] }
+  Space -> opens README.md
+  Enter -> renames README.md
+ ✓ PROOF #69255: Enter in the File Explorer > without a binding (default)
+ × PROOF #69255: Enter in the File Explorer > with 'fileExplorer.open': ['Enter'] in Settings → Keyboard Shortcuts
+   → expected [] to deeply equal [ 'README.md' ]
+AssertionError: expected [] to deeply equal [ 'README.md' ]
+      Tests  1 failed | 1 passed (2)
